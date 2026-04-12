@@ -1,8 +1,7 @@
-# 📊 GPA Visualizer & Certificate Generator
+GPA Visualizer & Certificate Generator
 
 An interactive Python project that helps students understand their semester performance through data visualization and a creative certificate generator.
 
-## ✨ Overview
 
 This program asks the user for:
 - The number of courses taken
@@ -13,7 +12,7 @@ It then calculates the student’s GPA and generates:
 2. **A bar chart** comparing grades across all courses  
 3. **A personalized, decorative GPA certificate** using the Turtle graphics library  
 
-## 🚀 Features
+Features
 
 - User-input–driven GPA calculation  
 - Matplotlib pie chart showing credit distribution  
@@ -21,13 +20,13 @@ It then calculates the student’s GPA and generates:
 - Turtle-based certificate with text, borders, and design elements  
 - Works for any number of courses  
 
-## 🛠 Tech Stack
+Tech Stack
 
 - **Language:** Python  
 - **Libraries:** Matplotlib, Turtle  
 - **Tools:** VS Code / Jupyter Notebook  
 
-## ▶️ How to Run
+How to Run
 
 1. Clone the repo:
    ```bash
