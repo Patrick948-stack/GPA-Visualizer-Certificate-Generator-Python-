@@ -19,14 +19,24 @@ def plot_gpa_chart(courses):
     plt.title('Individual Course Performance')
     plt.xlabel("Courses")
     plt.ylabel("GPA Per course (0-4.0)")
-    plt.ylim(0, 4.0)
+    plt.ylim(0, 4.5)
     plt.bar(course_list, grade_list, color=colours)
 
     # Pie chart
+    grade_weight_list = []
+    credit_list = [course["credits"] for course in courses]
+    total_credits = sum(credit_list)
+    for i in range(len(credit_list)):
+        credit = credit_list[i]
+        grade = grade_list[i]
+        grade_weight_list.append(credit * grade/total_credits)
+
+
+    
     plt.subplot(1, 2, 2)
-    plt.title('Grade Distribution')
-    plt.pie(grade_list, labels=course_list, shadow=True, colors=colours)
-    plt.legend(title="Course list")
+    plt.title('Grade Weight Per Course')
+    plt.pie(grade_weight_list, labels=course_list, shadow=True, colors=colours)
+    plt.legend(title="Course weight")
 
     plt.tight_layout()
     plt.show()
